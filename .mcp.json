@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vegas": {
+      "command": "uv",
+      "args": ["run", "--directory", "server", "vegas_mcp.py"]
+    }
+  }
+}

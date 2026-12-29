@@ -1,0 +1,11 @@
+[project]
+name = "vegas-mcp"
+version = "0.1.0"
+description = "MCP server for VEGAS Pro 21, talking to the VegasMcpBridge extension"
+requires-python = ">=3.11"
+dependencies = [
+    "faster-whisper>=1.2.1",
+    "librosa>=0.11.0",
+    "mcp>=2,<3",
+    "pillow>=13.0.0",
+]
